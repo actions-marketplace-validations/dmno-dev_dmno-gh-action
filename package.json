@@ -51,7 +51,7 @@
     "@typescript-eslint/eslint-plugin": "^8.18.0",
     "@typescript-eslint/parser": "^8.18.0",
     "@vercel/ncc": "^0.38.3",
-    "@vitest/coverage-v8": "^2.1.8",
+    "@vitest/coverage-v8": "^4.0.10",
     "dmno": "^0.0.35",
     "eslint": "^8.57.0",
     "eslint-plugin-jest": "^28.9.0",
